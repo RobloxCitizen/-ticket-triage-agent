@@ -1,3 +1,12 @@
+---
+title: Ticket Triage Agent
+emoji: 🎫
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
 # Ticket triage agent
 
 > Multi-agent support-ticket automation: classify -> retrieve context (RAG) -> draft a reply -> route to auto-send or escalate to a human.
