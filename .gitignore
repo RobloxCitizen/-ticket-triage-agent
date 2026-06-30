@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv_check/
+.env
+data/qdrant_local/
+.pytest_cache/
+.streamlit/
+*.egg-info/
+.DS_Store

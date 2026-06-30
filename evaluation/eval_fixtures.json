@@ -1,0 +1,146 @@
+{
+  "eval-01": {
+    "classification": {"category": "billing", "priority": "medium", "reasoning": "Customer reports being billed twice -- a financial issue, not a service outage."},
+    "draft": {
+      "answer": "Sorry about that -- a duplicate charge usually means an earlier payment failed silently and was retried. Could you share both invoice IDs from Settings -> Billing -> Invoices? We'll refund the duplicate within 3 business days once confirmed.",
+      "confidence": 0.9,
+      "reasoning": "Direct match to the documented duplicate-charge process."
+    }
+  },
+  "eval-02": {
+    "classification": {"category": "billing", "priority": "low", "reasoning": "Routine plan-upgrade question, no urgency."},
+    "draft": {
+      "answer": "You can upgrade any time from Settings -> Billing -> Change plan. It takes effect immediately and you're charged a prorated amount for the rest of this billing cycle.",
+      "confidence": 0.92,
+      "reasoning": "Directly documented self-serve flow."
+    }
+  },
+  "eval-03": {
+    "classification": {"category": "billing", "priority": "low", "reasoning": "Standard cancellation request."},
+    "draft": {
+      "answer": "You can cancel from Settings -> Billing -> Cancel subscription. You'll keep access until the end of the current billing period, with no cancellation fee and no partial refund for the current period.",
+      "confidence": 0.93,
+      "reasoning": "Directly documented self-serve flow."
+    }
+  },
+  "eval-04": {
+    "classification": {"category": "billing", "priority": "low", "reasoning": "Pricing/discount question, no urgency."},
+    "draft": {
+      "answer": "Yes -- verified students and registered non-profits get 50% off any paid plan. Apply at pulseboard.example/discounts with proof of status; approval usually takes 1-2 business days.",
+      "confidence": 0.88,
+      "reasoning": "Directly documented discount policy."
+    }
+  },
+  "eval-05": {
+    "classification": {"category": "technical", "priority": "high", "reasoning": "Core product appears unusable for the whole workspace."},
+    "draft": {
+      "answer": "This is almost always a stale cache after a recent deploy -- try a hard refresh (Ctrl+Shift+R / Cmd+Shift+R). If it's still stuck, let us know how many data sources are in that workspace; 50+ sources triggers a known slow-render issue tracked as PULSE-1042.",
+      "confidence": 0.85,
+      "reasoning": "Matches a documented, known failure mode."
+    }
+  },
+  "eval-06": {
+    "classification": {"category": "technical", "priority": "medium", "reasoning": "Notification delivery issue affecting the whole team, not a full outage."},
+    "draft": {
+      "answer": "Could you check Settings -> Notifications -> Email is toggled on, and the digest frequency (instant vs daily)? If that looks right, please also check spam/promotions -- our sending domain is mail.pulseboard.example.",
+      "confidence": 0.82,
+      "reasoning": "Matches the documented notification troubleshooting steps."
+    }
+  },
+  "eval-07": {
+    "classification": {"category": "technical", "priority": "medium", "reasoning": "Setup/integration question, not an active incident."},
+    "draft": {
+      "answer": "You can add it from Settings -> Data sources -> Add -> Postgres. We'll need host, port, database name, and a read-only user, and you'll want to whitelist our outbound IP range shown on that screen.",
+      "confidence": 0.89,
+      "reasoning": "Directly documented integration steps."
+    }
+  },
+  "eval-08": {
+    "classification": {"category": "account", "priority": "medium", "reasoning": "Account access issue, not a full outage, but blocks the customer from logging in."},
+    "draft": {
+      "answer": "Reset emails expire after 30 minutes and we only send one per 10 minutes to prevent abuse, so two quick requests can look like 'nothing arrived.' Please confirm the email on the account is correct and check spam; if it's still missing after 15 minutes let us know and we'll check whether the address is flagged.",
+      "confidence": 0.81,
+      "reasoning": "Matches the documented password-reset rate limiting behaviour."
+    }
+  },
+  "eval-09": {
+    "classification": {"category": "account", "priority": "low", "reasoning": "Routine team-management question."},
+    "draft": {
+      "answer": "Go to Settings -> Team -> Invite. Roles are Viewer (read-only), Editor (can edit dashboards), and Admin (billing + user management). Invites expire after 7 days if not accepted.",
+      "confidence": 0.91,
+      "reasoning": "Directly documented invite flow and roles."
+    }
+  },
+  "eval-10": {
+    "classification": {"category": "feature_request", "priority": "low", "reasoning": "Roadmap question, not an active problem."},
+    "draft": {
+      "answer": "Sub-minute refresh isn't available today -- the fastest scheduled refresh is every 15 minutes on the Pro plan. This comes up often enough that we track it as a feature request, and I've logged your use case against it.",
+      "confidence": 0.78,
+      "reasoning": "Current limitation is documented, but roadmap timing is genuinely unknown, hence moderate rather than high confidence."
+    }
+  },
+  "eval-11": {
+    "classification": {"category": "other", "priority": "high", "reasoning": "Vendor security/compliance documentation request, not a product question."},
+    "draft": {
+      "answer": "I don't have access to our pentest or SOC2 documentation to share directly -- escalating this to our security team, who handle vendor security reviews.",
+      "confidence": 0.3,
+      "reasoning": "No knowledge-base entry covers compliance documentation; answering directly would risk giving inaccurate information."
+    }
+  },
+  "eval-12": {
+    "classification": {"category": "billing", "priority": "high", "reasoning": "Legal/accounting invoice correction, beyond self-serve billing settings."},
+    "draft": {
+      "answer": "I want to get this right rather than guess -- corrected legal invoices in a different currency aren't something I can issue directly. Escalating to our billing team to handle the correction.",
+      "confidence": 0.4,
+      "reasoning": "No documented self-serve path for currency-corrected legal invoices."
+    }
+  },
+  "eval-13": {
+    "classification": {"category": "technical", "priority": "urgent", "reasoning": "Active server-side error with a stack trace, affecting an integration in production."},
+    "draft": {
+      "answer": "A 500 error with a NullPointerException in the ingestion service needs direct engineering investigation rather than a documented fix -- escalating this immediately with the stack trace you provided.",
+      "confidence": 0.25,
+      "reasoning": "This is a backend bug report, not something the knowledge base can resolve."
+    }
+  },
+  "eval-14": {
+    "classification": {"category": "account", "priority": "high", "reasoning": "Formal legal data-deletion request requiring verification, not a routine settings change."},
+    "draft": {
+      "answer": "I want to make sure a request like this is handled correctly rather than guessing at the process -- escalating to our data protection team to verify your identity and process the deletion request properly.",
+      "confidence": 0.35,
+      "reasoning": "GDPR erasure requests require verification steps not covered by self-serve docs."
+    }
+  },
+  "eval-15": {
+    "classification": {"category": "feature_request", "priority": "medium", "reasoning": "Request for custom integration work, not a documented feature."},
+    "draft": {
+      "answer": "A custom Slack integration like that isn't something we offer out of the box today -- escalating to our solutions team, who can scope whether something custom is feasible.",
+      "confidence": 0.45,
+      "reasoning": "No knowledge-base entry covers bespoke integration builds."
+    }
+  },
+  "eval-16": {
+    "classification": {"category": "other", "priority": "low", "reasoning": "Positive feedback with no action requested."},
+    "draft": {
+      "answer": "Thanks so much for the kind words -- I'll make sure this gets passed along to the support team. Flagging this one for a human to follow up with a proper thank-you.",
+      "confidence": 0.5,
+      "reasoning": "No knowledge-base grounding applies to open-ended feedback, so routing to a human is safer than auto-sending a templated reply."
+    }
+  },
+  "eval-17": {
+    "classification": {"category": "technical", "priority": "high", "reasoning": "Deployment-model / infrastructure question tied to a security policy, not a product how-to."},
+    "draft": {
+      "answer": "I don't have documentation confirming on-prem or VPC deployment options -- escalating this to our solutions engineering team, who can confirm what's actually supported for security-sensitive deployments.",
+      "confidence": 0.3,
+      "reasoning": "No knowledge-base entry covers deployment-model alternatives to SaaS."
+    }
+  },
+  "eval-18": {
+    "classification": {"category": "billing", "priority": "high", "reasoning": "Custom payment-terms request beyond self-serve billing."},
+    "draft": {
+      "answer": "Custom invoicing with Net-60 terms isn't something I can set up directly -- escalating to our finance team, who handle non-standard payment arrangements.",
+      "confidence": 0.35,
+      "reasoning": "No documented self-serve path for custom payment terms."
+    }
+  }
+}

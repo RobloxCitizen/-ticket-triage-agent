@@ -1,0 +1,26 @@
+[
+  {
+    "ticket_id": "demo-1",
+    "subject": "Charged twice this month",
+    "body": "Hi, I noticed two charges of $49 on my card this month for Pulseboard Pro. Can you check what happened?",
+    "customer_email": "finance@acme.example"
+  },
+  {
+    "ticket_id": "demo-2",
+    "subject": "Dashboard stuck loading",
+    "body": "Our main dashboard has been stuck on the loading spinner for the last 20 minutes and we have a board meeting in an hour!",
+    "customer_email": "ops@northwind.example"
+  },
+  {
+    "ticket_id": "demo-3",
+    "subject": "Custom SSO with per-dashboard IP allowlisting",
+    "body": "We need to integrate our internal Okta with custom claims and restrict access per dashboard by IP range. Is this supported, and how do we set it up?",
+    "customer_email": "it-admin@globex.example"
+  },
+  {
+    "ticket_id": "demo-4",
+    "subject": "Any plan to add real-time refresh?",
+    "body": "Is sub-minute refresh coming soon? We'd like to use Pulseboard for a trading-floor display and hourly/15-min refresh is too slow for that.",
+    "customer_email": "data@initech.example"
+  }
+]

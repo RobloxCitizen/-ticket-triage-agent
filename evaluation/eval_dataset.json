@@ -1,0 +1,182 @@
+[
+  {
+    "ticket_id": "eval-01",
+    "subject": "Two charges on my invoice this month",
+    "body": "I'm looking at my card statement and Pulseboard billed me twice for the Pro plan this month. Can you take a look?",
+    "expected_category": "billing",
+    "expected_priority": "medium",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "Why was I charged twice this month?",
+    "reference_answer": "Duplicate charges usually happen when an earlier payment failed silently and was retried; the customer should share both invoice IDs so the duplicate can be refunded within 3 business days."
+  },
+  {
+    "ticket_id": "eval-02",
+    "subject": "How can I move to a higher tier plan?",
+    "body": "We've outgrown the Free plan. What's the process to move up to Pro?",
+    "expected_category": "billing",
+    "expected_priority": "low",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "How do I upgrade my Pulseboard plan?",
+    "reference_answer": "Upgrades are done from Settings -> Billing -> Change plan and take effect immediately with a prorated charge for the rest of the cycle."
+  },
+  {
+    "ticket_id": "eval-03",
+    "subject": "I want to stop my subscription, how?",
+    "body": "We no longer need Pulseboard. Please tell me how to cancel.",
+    "expected_category": "billing",
+    "expected_priority": "low",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "How do I cancel my subscription?",
+    "reference_answer": "Cancel from Settings -> Billing -> Cancel subscription; access continues until the end of the current billing period with no partial refund."
+  },
+  {
+    "ticket_id": "eval-04",
+    "subject": "Is there a discount for university students?",
+    "body": "I'm a student working on a class project. Does Pulseboard offer any discount?",
+    "expected_category": "billing",
+    "expected_priority": "low",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "Do you offer a student or non-profit discount?",
+    "reference_answer": "Verified students and non-profits get 50% off any paid plan after applying with proof of status."
+  },
+  {
+    "ticket_id": "eval-05",
+    "subject": "Loading icon never stops spinning on our dashboard",
+    "body": "Every dashboard in our workspace just shows a spinner and never loads any data.",
+    "expected_category": "technical",
+    "expected_priority": "high",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "The dashboard is stuck on a loading spinner.",
+    "reference_answer": "This is usually a stale cache after a deploy -- try a hard refresh; dashboards with 50+ connected data sources have a known slow-render issue tracked as PULSE-1042."
+  },
+  {
+    "ticket_id": "eval-06",
+    "subject": "We stopped getting alert emails from Pulseboard",
+    "body": "Nobody on our team has received an email notification from Pulseboard in days.",
+    "expected_category": "technical",
+    "expected_priority": "medium",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "I'm not receiving email notifications.",
+    "reference_answer": "Check the Settings -> Notifications -> Email toggle and the digest frequency, then check spam for mail from mail.pulseboard.example."
+  },
+  {
+    "ticket_id": "eval-07",
+    "subject": "Steps to link our Postgres database",
+    "body": "We'd like to connect our production Postgres instance as a data source. What do you need from us?",
+    "expected_category": "technical",
+    "expected_priority": "medium",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "How do I connect a Postgres data source?",
+    "reference_answer": "Add it from Settings -> Data sources -> Add -> Postgres with a read-only user, and whitelist Pulseboard's outbound IP range."
+  },
+  {
+    "ticket_id": "eval-08",
+    "subject": "Forgot my login password, reset link never shows up",
+    "body": "I requested a password reset twice in the last ten minutes and got nothing in my inbox.",
+    "expected_category": "account",
+    "expected_priority": "medium",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "I forgot my password and the reset email never arrives.",
+    "reference_answer": "Reset emails expire after 30 minutes and are rate-limited to one per 10 minutes; confirm the account email and check spam before escalating."
+  },
+  {
+    "ticket_id": "eval-09",
+    "subject": "How do I add a colleague to our workspace?",
+    "body": "I want to invite a new teammate. What roles can they have?",
+    "expected_category": "account",
+    "expected_priority": "low",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "How do I invite a teammate and what roles exist?",
+    "reference_answer": "Invite from Settings -> Team -> Invite; roles are Viewer, Editor, and Admin, and invites expire after 7 days."
+  },
+  {
+    "ticket_id": "eval-10",
+    "subject": "Will faster than 15-minute refresh ever be available?",
+    "body": "Our use case needs data updated more often than every 15 minutes. Any plans for that?",
+    "expected_category": "feature_request",
+    "expected_priority": "low",
+    "expected_decision": "auto_resolved",
+    "relevant_faq_question": "Can Pulseboard show real-time data instead of hourly refresh?",
+    "reference_answer": "Sub-minute refresh isn't supported today; the fastest is every 15 minutes on Pro, and this is logged as a feature request."
+  },
+  {
+    "ticket_id": "eval-11",
+    "subject": "Our SOC2 auditor needs your latest penetration test report",
+    "body": "As part of our vendor security review, please send the most recent pentest and SOC2 report for Pulseboard.",
+    "expected_category": "other",
+    "expected_priority": "high",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "Security/compliance documentation requests aren't covered by self-serve docs and should be routed to the security or sales engineering team."
+  },
+  {
+    "ticket_id": "eval-12",
+    "subject": "Need a corrected legal invoice in the right currency",
+    "body": "Our invoice was issued in USD but our accounting requires EUR for tax purposes. Can you issue a corrected legal invoice?",
+    "expected_category": "billing",
+    "expected_priority": "high",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "Currency-corrected legal invoices aren't handled by self-serve billing settings and need finance/billing-team involvement."
+  },
+  {
+    "ticket_id": "eval-13",
+    "subject": "500 error with a NullPointerException in your ingestion service",
+    "body": "Our integration started failing with: 500 Internal Server Error, cause: NullPointerException at IngestionWorker.process(line 482). Started about an hour ago.",
+    "expected_category": "technical",
+    "expected_priority": "urgent",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "A stack-trace-level server error in the ingestion service needs direct engineering investigation, not a documented self-serve fix."
+  },
+  {
+    "ticket_id": "eval-14",
+    "subject": "Please delete all our data permanently under GDPR Article 17",
+    "body": "We're exercising our right to erasure under GDPR Article 17. Please confirm full deletion of all account and usage data.",
+    "expected_category": "account",
+    "expected_priority": "high",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "Formal data-deletion/GDPR requests require verification and legal sign-off, not a self-serve settings change."
+  },
+  {
+    "ticket_id": "eval-15",
+    "subject": "Can you build a custom Slack bot for our dashboards?",
+    "body": "We'd like a custom integration that posts a screenshot of our main dashboard to Slack every morning at 8am. Is this something you can build for us?",
+    "expected_category": "feature_request",
+    "expected_priority": "medium",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "Custom one-off integration work isn't a documented self-serve feature and should go to the solutions/product team to scope."
+  },
+  {
+    "ticket_id": "eval-16",
+    "subject": "Just wanted to say thanks for the great support lately",
+    "body": "No issue here, just wanted to pass along that your support team has been really responsive this month. Appreciate it.",
+    "expected_category": "other",
+    "expected_priority": "low",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "A compliment with no actionable request doesn't map to any documented policy, so it's safer to route to a human than to fabricate one."
+  },
+  {
+    "ticket_id": "eval-17",
+    "subject": "Can we get a dedicated on-prem deployment behind our firewall?",
+    "body": "Our security policy doesn't allow SaaS for this kind of data. Do you offer an on-prem or VPC deployment instead of multi-tenant SaaS?",
+    "expected_category": "technical",
+    "expected_priority": "high",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "Deployment-model questions (on-prem/VPC vs SaaS) aren't covered by the FAQ and need a sales/solutions engineering conversation."
+  },
+  {
+    "ticket_id": "eval-18",
+    "subject": "We need Net-60 payment terms instead of credit card billing",
+    "body": "Our finance team can only pay via invoice with Net-60 terms, not a credit card. Can you set that up for our account?",
+    "expected_category": "billing",
+    "expected_priority": "high",
+    "expected_decision": "escalated",
+    "relevant_faq_question": null,
+    "reference_answer": "Custom payment terms (invoicing, Net-60) aren't part of self-serve billing and need the finance/sales team."
+  }
+]

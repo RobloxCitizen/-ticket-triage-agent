@@ -1,0 +1,50 @@
+{
+  "demo-1": {
+    "classification": {
+      "category": "billing",
+      "priority": "medium",
+      "reasoning": "Customer reports a duplicate billing charge -- a financial issue, but not a service outage."
+    },
+    "draft": {
+      "answer": "Sorry about that -- a duplicate charge usually happens when an earlier payment failed silently and was retried. Could you share the two invoice IDs from Settings -> Billing -> Invoices? Once confirmed, we'll refund the duplicate within 3 business days.",
+      "confidence": 0.91,
+      "reasoning": "The knowledge base has a direct, specific entry for duplicate charges; the answer follows it closely."
+    }
+  },
+  "demo-2": {
+    "classification": {
+      "category": "technical",
+      "priority": "high",
+      "reasoning": "Core dashboard appears unavailable ahead of a time-sensitive business meeting."
+    },
+    "draft": {
+      "answer": "This is almost always a stale cache after a recent deploy -- please try a hard refresh (Ctrl+Shift+R or Cmd+Shift+R). If it's still stuck, let us know how many data sources are connected to that workspace; dashboards with 50+ sources have a known slow-render issue we're tracking as PULSE-1042.",
+      "confidence": 0.83,
+      "reasoning": "Matches a known, documented failure mode with a clear first troubleshooting step."
+    }
+  },
+  "demo-3": {
+    "classification": {
+      "category": "technical",
+      "priority": "high",
+      "reasoning": "Enterprise SSO and per-dashboard network policy request, outside documented self-serve features."
+    },
+    "draft": {
+      "answer": "I want to make sure you get an accurate answer here rather than guessing -- per-dashboard IP allowlisting combined with custom Okta claims isn't something I have documentation for. Escalating this to our solutions engineering team, who can confirm what's actually supported.",
+      "confidence": 0.35,
+      "reasoning": "No knowledge-base entry covers this integration; answering directly would risk a confidently wrong response."
+    }
+  },
+  "demo-4": {
+    "classification": {
+      "category": "feature_request",
+      "priority": "low",
+      "reasoning": "Customer is asking about roadmap timing, not reporting an active problem."
+    },
+    "draft": {
+      "answer": "Real-time, sub-minute refresh isn't available today -- the fastest scheduled refresh is every 15 minutes on the Pro plan. This comes up often enough that we track it as a feature request; I've logged your use case (trading-floor display) against it.",
+      "confidence": 0.68,
+      "reasoning": "The current limitation is documented, but the roadmap timing is genuinely unknown, so confidence is moderate rather than high."
+    }
+  }
+}

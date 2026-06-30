@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How do I upgrade my Pulseboard plan?",
+    "answer": "Go to Settings -> Billing -> Change plan. Upgrades take effect immediately and you're charged a prorated amount for the rest of the billing cycle. Downgrades take effect at the start of the next cycle."
+  },
+  {
+    "question": "Why was I charged twice this month?",
+    "answer": "A duplicate charge usually means a previous payment failed silently and was retried. Check Settings -> Billing -> Invoices: if you see two invoices for the same period, reply to this ticket with the invoice IDs and we will refund the duplicate within 3 business days."
+  },
+  {
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to Settings -> Billing -> Cancel subscription. You keep access until the end of the current billing period. There is no cancellation fee and no partial refund for the current period."
+  },
+  {
+    "question": "Do you offer a student or non-profit discount?",
+    "answer": "Yes, 50% off any paid plan for verified students and registered non-profits. Apply at pulseboard.example/discounts with proof of status; approval usually takes 1-2 business days."
+  },
+  {
+    "question": "The dashboard is stuck on a loading spinner.",
+    "answer": "This is almost always a stale browser cache after a deploy. Ask the customer to hard-refresh (Ctrl+Shift+R / Cmd+Shift+R). If that doesn't help, check whether their workspace has more than 50 connected data sources -- the dashboard currently has a known slow-render issue above that threshold, tracked as PULSE-1042."
+  },
+  {
+    "question": "I'm not receiving email notifications.",
+    "answer": "Check Settings -> Notifications -> Email to confirm the toggle is on, then check the workspace's notification digest frequency (instant vs daily). If both look correct, ask the customer to check spam/promotions folders -- our sending domain is mail.pulseboard.example."
+  },
+  {
+    "question": "How do I connect a Postgres data source?",
+    "answer": "Settings -> Data sources -> Add -> Postgres. We need host, port, database name, and a read-only user. Whitelist our outbound IP range (listed on the Add Postgres screen) in the customer's firewall/security group."
+  },
+  {
+    "question": "Can I export a dashboard as PDF or share it publicly?",
+    "answer": "PDF export is available on any dashboard via the Share menu -> Export PDF. Public share links are a Pro-plan feature; on the Free plan, sharing is limited to workspace members."
+  },
+  {
+    "question": "How do I invite a teammate and what roles exist?",
+    "answer": "Settings -> Team -> Invite. Roles are Viewer (read-only), Editor (can edit dashboards), and Admin (billing + user management). Invites expire after 7 days if not accepted."
+  },
+  {
+    "question": "I forgot my password and the reset email never arrives.",
+    "answer": "Password reset emails expire after 30 minutes and only one is sent per 10 minutes to prevent abuse. Confirm the account email is correct and check spam. If still missing after 15 minutes, escalate to account team to verify the account isn't flagged for a typo'd email domain."
+  },
+  {
+    "question": "Can Pulseboard show real-time data instead of hourly refresh?",
+    "answer": "Real-time (sub-minute) refresh is not currently supported -- the fastest scheduled refresh is every 15 minutes on the Pro plan. This is a frequently requested feature; log it under feature_request so product can track demand."
+  },
+  {
+    "question": "Is there an API to pull dashboard data programmatically?",
+    "answer": "Yes, the REST API is documented at docs.pulseboard.example/api. API access requires a Pro plan and a personal access token generated under Settings -> Developer -> Tokens."
+  }
+]
