@@ -1,13 +1,13 @@
 ---
-title: Ticket Triage Agent
-emoji: 🎫
+title: Request Triage Agent
+emoji: ✉️
 colorFrom: blue
 colorTo: indigo
 sdk: docker
 app_port: 7860
 pinned: false
 ---
-# Ticket Triage Agent
+# Request Triage Agent
 
 ![CI](https://github.com/YOUR_USER/ticket-triage-agent/actions/workflows/ci.yml/badge.svg)
 
@@ -56,7 +56,7 @@ The default run computes classification/decision-routing accuracy and retrieval 
 ## Project structure
 
 ```
-ticket-triage-agent/
+request-triage-agent/
 ├── .github/workflows/ci.yml   # runs pytest on every push
 ├── data/
 │   ├── faq_kb.json            # demo knowledge base (fictional SaaS product)
