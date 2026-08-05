@@ -11,7 +11,7 @@ pinned: false
 
 ![CI](https://github.com/YOUR_USER/ticket-triage-agent/actions/workflows/ci.yml/badge.svg)
 
-> Multi-agent support-ticket automation: classify → retrieve context (RAG) → draft a reply → route to auto-send or escalate to a human.
+> Multi-agent support automation: classify → retrieve context (RAG) → draft a reply → route to auto-send or escalate to a human.
 
 ## The problem this solves
 
@@ -21,7 +21,7 @@ A large share of inbound support tickets are repeat questions a knowledge base a
 
 ```mermaid
 flowchart TD
-    A[Incoming ticket] --> B[Classifier agent\ncategory + priority]
+    A[Incoming request] --> B[Classifier agent\ncategory + priority]
     B --> C[RAG + draft agent\nQdrant search -> LLM draft]
     C --> D{Confidence check}
     D -->|>= threshold| E[Auto-resolve\nsend reply]
