@@ -15,7 +15,7 @@ pinned: false
 
 ## The problem this solves
 
-A large share of inbound support requests are repeat questions a knowledge base already answers. This agent reads an incoming ticket, classifies it, pulls the relevant knowledge-base context, drafts a reply, and only sends it automatically when it's actually confident — otherwise it hands the ticket to a human with the draft and its reasoning attached. The same graph shape (classify → retrieve/act → confidence check → route) generalises directly to other business-process-automation tasks: invoice triage, lead routing, marketplace listing checks.
+A large share of inbound support requests are repeat questions a knowledge base already answers. This agent reads an incoming request, classifies it, pulls the relevant knowledge-base context, drafts a reply, and only sends it automatically when it's actually confident — otherwise it hands the ticket to a human with the draft and its reasoning attached. The same graph shape (classify → retrieve/act → confidence check → route) generalises directly to other business-process-automation tasks: invoice triage, lead routing, marketplace listing checks.
 
 ## Architecture
 
